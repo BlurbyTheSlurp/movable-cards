@@ -1,10 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="/Assets/css/styles.css" />
-  </head>
-  <body></body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="Assets/css/styles.css"/>
+  <title>Movable cards</title>
+</head>
+<body>
+  <h1>Interactable cards</h1>
+  <div class="board" id="board">
+    <div class="card" tabindex="0" data-x="20" data-y="20">Drag me</div>
+    <div class="card" tabindex="0" data-x="200" data-y="40">Move me</div>
+    <div class="card" tabindex="0" data-x="100" data-y="200">Reposition me</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
